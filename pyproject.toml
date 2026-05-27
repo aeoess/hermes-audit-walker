@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hermes-audit-walker"
-version = "0.1.0-dev"
+version = "0.1.0"
 description = "Offline audit walker for the APS x hermes-decision-receipts reference integration (NousResearch/hermes-agent#11692)"
 readme = "README.md"
 license = { text = "Apache-2.0" }

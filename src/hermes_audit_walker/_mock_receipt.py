@@ -1,16 +1,17 @@
-"""Mock of the ScopeBlind/hermes-decision-receipts ReceiptSigner.
+"""Mock of the VeritasActa/hermes-decision-receipts ReceiptSigner.
 
-This is a stand-in mirroring the EXPECTED signer.py shape discussed in
-NousResearch/hermes-agent#11692. The shape (payload + signature envelope,
-JCS canonicalization, Ed25519 signatures, `delegation_chain_root` field
-that cross-references the APS side) is based on the public thread and the
-expected contract, NOT a verified copy of the unpublished
-ScopeBlind/hermes-decision-receipts repo.
+The real signer is now published at
+``VeritasActa/hermes-decision-receipts@v0.1.0`` (commit ``e00b1a1``,
+2026-05-17). Worked examples 03 and 04 in ``examples/`` exercise the real
+signer end-to-end; this mock is retained for offline tests that do not
+need the real package installed (e.g. CI without git fetch, sandboxed
+verifier walks).
 
-The mock is used only for worked examples and tests until that repo
-publishes v0.1.0. When the real signer is available, the worked examples
-and tests swap to it if the published shape matches the expected contract,
-and both sides tag v0.1.0.
+Contract: payload + signature envelope, JCS canonicalization, Ed25519
+signatures, ``delegation_chain_root`` cross-referencing the APS side,
+predicateType ``https://veritasacta.com/attestation/decision-receipt/v0.1``.
+The mock is byte-stable against the real signer for the worked-example
+fixtures committed in ``tests/composition/`` of aeoess/hermes-aps-delegation.
 
 Lifted verbatim from
 ``tests/composition/test_roundtrip_hermes_decision_receipts.py`` in
@@ -61,7 +62,7 @@ class MockReceipt:
 
 
 class MockHermesDecisionReceiptSigner:
-    """Mirror of ScopeBlind/hermes-decision-receipts ReceiptSigner."""
+    """Mirror of VeritasActa/hermes-decision-receipts ReceiptSigner."""
 
     def __init__(
         self,

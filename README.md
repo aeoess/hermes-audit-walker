@@ -80,10 +80,10 @@ The APS side of the reference integration is complete and CI-green:
   test into a real module + CLI.
 
 The third repo in the integration,
-[ScopeBlind/hermes-decision-receipts](https://github.com/ScopeBlind/hermes-decision-receipts),
+[VeritasActa/hermes-decision-receipts](https://github.com/VeritasActa/hermes-decision-receipts),
 is not yet published. While that repo is in flight, the worked examples and
 tests here use a local mock of the expected receipt signer shape derived from
-the #11692 thread. When ScopeBlind publishes, the mock is swapped for the real
+the #11692 thread. The real signer is now published at VeritasActa v0.1.0; the mock is swapped for it in
 signer if the published shape matches the expected contract, and both sides
 tag `v0.1.0`.
 
@@ -94,4 +94,4 @@ Apache-2.0.
 ## Sibling repos
 
 - [aeoess/hermes-aps-delegation](https://github.com/aeoess/hermes-aps-delegation)
-- [ScopeBlind/hermes-decision-receipts](https://github.com/ScopeBlind/hermes-decision-receipts) (pending publish)
+- [VeritasActa/hermes-decision-receipts](https://github.com/VeritasActa/hermes-decision-receipts) at v0.1.0 (commit e00b1a1)

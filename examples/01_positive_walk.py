@@ -3,7 +3,7 @@ cross-link them, then run the offline audit walker.
 
 This mirrors the positive path of the round-trip test in
 aeoess/hermes-aps-delegation. The receipt signer is the local mock until
-ScopeBlind/hermes-decision-receipts publishes.
+VeritasActa/hermes-decision-receipts (published v0.1.0).
 
 Expected output: full pass on all seven checks.
 """
