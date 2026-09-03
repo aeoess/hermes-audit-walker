@@ -1,3 +1,5 @@
+> Archived 2026-09-02. Offline audit walker from the hermes-decision-receipts thread; kept as a record, not maintained.
+
 # hermes-audit-walker
 
 Standalone offline verifier for the reference integration committed in
